@@ -1,0 +1,120 @@
+SHINING SOUL II EDITOR - NON-COMMERCIAL PROPRIETARY LICENSE v1.0
+Copyright (c) 2026 Eugzero0000. All rights reserved, except as expressly granted.
+Author: https://github.com/Eugzero0000 | Discord: eugzero.
+
+ENGLISH - controlling text
+
+1. Scope and ownership
+This license applies solely to the original contributions to Shining Soul II
+Editor for which Eugzero0000 holds the necessary rights (the "Editor"). It does
+not claim ownership of Shining Soul II, ROMs, game assets, third-party software,
+or independently created user content. This is not an open-source license.
+No ownership or intellectual-property rights are transferred.
+
+2. Limited permission
+You may download, install, run and make backup copies of the Editor solely for
+personal, hobby, educational or research purposes that are non-commercial.
+You may share complete, unmodified copies free of charge, preserving this
+license, attribution, all third-party notices and required source-access
+information. No permission is granted to publish or sublicense the Editor's
+proprietary source code or incorporate its original code into other software.
+Permissions required by mandatory law or third-party licenses are preserved.
+
+3. Prohibition of direct and indirect commercial use
+Any direct or indirect commercial or profit-making use of the Editor is
+prohibited without the author's prior express written authorization.
+This includes selling, renting or licensing the Editor; charging for access;
+using it to provide paid services or produce content, patches, ROM hacks or
+other deliverables offered for sale or used in commercial activities; bundling
+it with paid products; and using it in advertising-funded, sponsored or other
+monetized activities or workflows intended to obtain commercial or financial
+benefit for oneself or others. Making the Editor available free of charge does
+not authorize indirect commercial exploitation. This restriction governs use
+of the Editor; it does not assert ownership of users' independent creations.
+
+4. Third-party components and mandatory exceptions
+Third-party components remain governed exclusively by their own licenses.
+Their notices are in THIRD_PARTY_LICENSES. Nothing here restricts rights those
+licenses grant, including commercial use of those components in isolation,
+access to their corresponding source, modification, redistribution, replacement
+or relinking. In particular, modification of LGPL-covered libraries and reverse
+engineering of the combined work for debugging such modifications are permitted
+as required by the LGPL. See THIRD_PARTY_LICENSES/SOURCE_ACCESS.txt for library
+versions, source locations and replacement instructions. In any conflict,
+mandatory law and the applicable third-party license prevail for that component.
+This license does not grant rights to ROMs, game content or others' trademarks.
+
+5. Beta; no warranty; limitation of liability
+The Editor is experimental beta software and may damage data or produce
+incompatible files. Keep independent backups. To the fullest extent permitted
+by applicable law, it is provided "AS IS", without warranties of any kind,
+including merchantability, fitness for a particular purpose and noninfringement.
+To that same extent, the author is not liable for claims or losses arising
+from its use, including lost data, damaged files or loss of profits. Nothing
+excludes liability or rights that cannot lawfully be excluded.
+
+6. Termination and other permissions
+The permissions granted here terminate upon breach. Stop the prohibited use
+and cease using or distributing the Editor under this license. This does not
+terminate any independent rights granted by third-party licenses or mandatory
+law. For any use outside these permissions, contact the author for separate
+written authorization. The English text controls interpretation; the Italian
+text below is an equivalent translation for convenience, subject to mandatory law.
+
+ITALIANO - traduzione
+
+1. Ambito e titolarita
+Questa licenza riguarda soltanto i contributi originali a Shining Soul II Editor
+per i quali Eugzero0000 possiede i diritti necessari ("Editor"). Non rivendica
+la proprieta di Shining Soul II, ROM, risorse del gioco, software di terzi o
+contenuti creati autonomamente dagli utenti. Non e una licenza open source.
+Non trasferisce proprieta o diritti di proprieta intellettuale.
+
+2. Permessi limitati
+Puoi scaricare, installare, eseguire e creare copie di backup dell'Editor
+esclusivamente per finalita personali, amatoriali, didattiche o di ricerca
+non commerciali. Puoi condividere copie complete e inalterate gratuitamente,
+conservando licenza, attribuzioni, avvisi dei terzi e informazioni richieste
+sull'accesso ai sorgenti. Non e concesso pubblicare o sublicenziare il codice
+sorgente proprietario dell'Editor o incorporarne il codice originale in altro
+software. Restano salvi i permessi imposti dalla legge o dalle licenze dei terzi.
+
+3. Divieto di uso commerciale diretto e indiretto
+E vietato qualsiasi uso commerciale o a scopo di lucro, diretto o indiretto,
+senza preventiva autorizzazione espressa e scritta dell'autore. Sono inclusi
+vendita, noleggio, concessione in licenza e accesso a pagamento; servizi a
+pagamento; produzione di contenuti, patch, ROM hack o altri risultati destinati
+alla vendita o ad attivita commerciali; abbinamento a prodotti a pagamento;
+attivita o processi finanziati dalla pubblicita, sponsorizzati o altrimenti
+monetizzati e destinati a procurare un vantaggio commerciale o economico a se
+o ad altri. La distribuzione gratuita non autorizza lo sfruttamento commerciale
+indiretto. Il divieto regola l'uso dell'Editor, senza rivendicare la proprieta
+delle creazioni indipendenti degli utenti.
+
+4. Componenti di terzi ed eccezioni obbligatorie
+I componenti di terzi restano soggetti esclusivamente alle rispettive licenze,
+conservate in THIRD_PARTY_LICENSES. Questa licenza non limita i diritti da esse
+concessi, compresi uso commerciale dei singoli componenti, accesso ai relativi
+sorgenti, modifica, redistribuzione, sostituzione o ricollegamento. Sono
+consentiti la modifica delle librerie LGPL e il reverse engineering dell'opera
+combinata per il debugging di tali modifiche nella misura richiesta dalla LGPL.
+THIRD_PARTY_LICENSES/SOURCE_ACCESS.txt indica versioni, fonti e istruzioni di
+sostituzione. In caso di conflitto prevalgono la legge inderogabile e la licenza
+del terzo per quel componente. Non sono concessi diritti su ROM, contenuti del
+gioco o marchi altrui.
+
+5. Beta; assenza di garanzie; responsabilita
+L'Editor e software beta sperimentale e puo danneggiare dati o produrre file
+incompatibili. Conserva backup indipendenti. Nei limiti consentiti dalla legge
+e fornito "COSI COM'E", senza garanzie, comprese commerciabilita, idoneita a
+uno scopo specifico e assenza di violazione di diritti. Negli stessi limiti
+l'autore non risponde di reclami o perdite derivanti dall'uso, inclusi perdita
+di dati, file danneggiati o mancati guadagni. Restano salvi responsabilita e
+diritti non escludibili per legge.
+
+6. Cessazione e altri permessi
+I permessi qui concessi cessano in caso di violazione: interrompi l'uso vietato
+e cessa uso o distribuzione dell'Editor ai sensi di questa licenza. Restano
+salvi i diritti autonomi derivanti dalle licenze dei terzi o dalla legge.
+Per usi diversi contatta l'autore per un'autorizzazione scritta separata.
+Il testo inglese prevale nell'interpretazione, salvo norme inderogabili.
