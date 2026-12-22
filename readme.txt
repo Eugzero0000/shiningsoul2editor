@@ -1,6 +1,14 @@
 # Shining Soul II Editor — Beta 1.0
 
+**Game Boy Advance · Windows 10/11 x64 · Portable · Italiano / English**
+
+[English](#english) | [Italiano](#italiano)
+
+---
+
 ## English
+
+[Features](#main-features) · [Download & startup](#download-and-startup) · [ROM loading](#rom-loading) · [Saving](#applying-and-saving-changes) · [Feedback & contacts](#beta-status-feedback-and-contacts) · [Special thanks](#special-thanks) · [License](#license-and-third-party-components)
 
 A map, sprite and game-data editor for **Shining Soul II for Game Boy Advance**, developed by [Eugzero0000](https://github.com/Eugzero0000).
 
@@ -56,7 +64,7 @@ Expansion remains experimental: individual tools have their own limits and compa
 
 ### Download and startup
 
-1. Download **`SS2Editor-beta-1.0.zip`** from this release's assets.
+1. Open this repository's **Releases** page and download **`SS2Editor-beta-1.0.zip`** from the Beta 1.0 assets.
 2. Extract the **entire archive** into a writable folder.
 3. Keep the `_internal` folder alongside `SS2Editor-beta-1.0.exe`.
 4. Run **`SS2Editor-beta-1.0.exe`**.
@@ -127,6 +135,8 @@ Shining Soul II and its game assets belong to their respective rights holders. T
 
 ## Italiano
 
+[Funzioni](#funzioni-principali) · [Download e avvio](#download-e-avvio) · [Caricamento ROM](#caricamento-della-rom) · [Salvataggio](#applicazione-e-salvataggio-delle-modifiche) · [Segnalazioni e contatti](#stato-della-beta-segnalazioni-e-contatti) · [Ringraziamenti](#ringraziamenti-speciali) · [Licenza](#licenza-e-componenti-di-terzi)
+
 Editor di mappe, sprite e dati di gioco per **Shining Soul II per Game Boy Advance**, sviluppato da [Eugzero0000](https://github.com/Eugzero0000).
 
 Questa versione offre un'applicazione **portable per Windows 10/11 x64**, avviabile in due modalità: finestra desktop dedicata oppure browser installato sul PC. Entrambe utilizzano lo stesso backend locale dell'editor.
@@ -181,7 +191,7 @@ L'espansione rimane sperimentale: ogni strumento ha limiti e requisiti di compat
 
 ### Download e avvio
 
-1. Scarica **`SS2Editor-beta-1.0.zip`** dagli allegati di questa release.
+1. Apri la pagina **Releases** di questa repository e scarica **`SS2Editor-beta-1.0.zip`** dagli allegati della Beta 1.0.
 2. Estrai **l'intero archivio** in una cartella scrivibile.
 3. Mantieni la cartella `_internal` accanto a `SS2Editor-beta-1.0.exe`.
 4. Avvia **`SS2Editor-beta-1.0.exe`**.
@@ -247,4 +257,3 @@ I sorgenti delle librerie Qt/PySide non modificate distribuite con questa beta s
 - [Sorgenti PySide6 / Shiboken6 6.10.2](https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.10.2-src/pyside-setup-everywhere-src-6.10.2.tar.xz)
 
 Shining Soul II e i relativi contenuti appartengono ai rispettivi titolari dei diritti. Questa licenza non concede diritti sul gioco, sulla ROM o sulle sue risorse.
-
